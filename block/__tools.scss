@@ -1,0 +1,134 @@
+
+
+.sunset-wrapper {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-image: url(../images/sunset__img.png);
+
+}
+
+.monstera-wrapper {
+  background-image: url(../images/monster__img.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+
+.sunset {
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  justify-content: end;
+  gap: 240px;
+  padding: 260px 62px 40px 0px;
+
+  &__left__title {
+    height: 20px;
+
+
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    /* identical to box height, or 143% */
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    color: #FFFFFF;
+  }
+
+  &__left__text {
+    width: 298px;
+    height: 60px;
+
+
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    /* or 143% */
+
+    color: #C0C0C0;
+
+
+  }
+
+}
+
+.wedo__items-div:hover .tools-items-div-item {
+  transform: translateX(100px);
+}
+
+.tools {
+  display: flex;
+
+  &__left {
+    width: 50%;
+    padding: 113px 60px;
+  }
+  &__left-div {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 14px;
+    padding: 60px 46px 40px 40px;
+  }
+
+  &__left-div-suptitle {
+    height: 20px;
+
+
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    /* identical to box height, or 143% */
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    color: #C0C0C0;
+  }
+
+  &__left-div-title {
+    height: 32px;
+
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 32px;
+    /* identical to box height, or 114% */
+
+    color: #FFFFFF;
+  }
+
+  &__left-div-text {
+    height: 80px;
+
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    /* or 143% */
+
+    color: #FFFFFF;
+
+
+  }
+
+  &__right {
+    background-image: url(../images/tools__img.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 50%;
+
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    padding: 484px 50px 40px 399.25px;
+  }
+}

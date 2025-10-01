@@ -1,0 +1,47 @@
+@import "./__general";
+
+.navbar-wrapper {
+  position: fixed;
+  z-index: 10;
+  box-shadow: 0px 3px 15px ;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px 152px;
+
+  &__right {
+    display: flex;
+    align-items: center;
+    gap: 31px;
+  }
+
+  &__list {
+    display: flex;
+    align-items: center;
+    gap: 56px;
+  }
+
+  &__link {
+    height: 20px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 20px;
+    /* identical to box height, or 154% */
+
+    color: #FFFFFF;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  &__button {
+    @extend %buttons;
+  }
+
+}

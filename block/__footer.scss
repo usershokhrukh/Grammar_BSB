@@ -1,0 +1,148 @@
+.footer {
+  display: flex;
+  flex-direction: column;
+  gap: 46px;
+  padding: 100px 136px;
+
+  &__section1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+  }
+
+  &__section1-left {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: start;
+
+  }
+
+  &__sections-text {
+    height: 20px;
+
+
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 20px;
+    /* identical to box height, or 154% */
+
+    color: #C0C0C0;
+  }
+
+  &__section1-right {
+    display: flex;
+    gap: 54px;
+  }
+
+  &__section1-right-left {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  &__section1-right-titles {
+    height: 20px;
+
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    /* identical to box height, or 143% */
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    color: #C0C0C0;
+
+  }
+
+  &__section1-right-lists {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  &__section2-title {
+    height: 20px;
+
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    /* identical to box height, or 143% */
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    color: #FFFFFF;
+
+  }
+
+  &__section2-left {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    padding: 36px 0px;
+    border-top: 2px solid white;
+    border-bottom: 2px solid white;
+
+  }
+
+  &__input-div {
+    position: relative;
+    top: 36px;
+  }
+
+  &__section2-right {
+    position: relative;
+    background-color: white;
+    border: none;
+    border-radius: 10px;
+    width: 468px;
+    height: 52px;
+    padding: 11px 6px;
+    font-family: 'Poppins';
+  }
+
+  &__section2-right:focus + .footer__label {  
+    top: -17px;
+  }
+
+
+  &__label {
+    position: relative;
+    left: -462px;
+    color: black;
+    font-family: 'Poppins';
+    font-size: 12px;
+    transition: all 0.5s ease-out;
+  }
+
+  &__input-item {
+    position: relative;
+    top: -40px;
+    right: -395px;
+    width: 63px;
+    height: 30px;
+    background-color: black;
+    border-radius: 10px;
+  }
+
+  &__sections-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+
+  &__sections-right svg {
+    color: rgba(255, 255, 255, 0.767);
+
+    &:hover {
+      opacity: 0.7;
+    }
+  }
+}

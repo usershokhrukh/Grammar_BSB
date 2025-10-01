@@ -1,0 +1,41 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+
+  background-color: #000000;
+}
+
+.contain {
+  position: relative;
+  width: 1440px;
+  flex-shrink: 10;
+  margin: auto;
+
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+%buttons {
+  padding: 9px 20px 13px 20px;
+  background-color: white;
+  border: none;
+  border-radius: 10px;
+  font-family: "Poppins";
+
+  &:hover {
+    opacity: 0.8;
+  }
+}
