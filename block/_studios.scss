@@ -1,7 +1,9 @@
 .wrapper-studios {
-  background-image: url(../images/intro__img.png);
+  background-image: url(../images/chattingbg-img.png);
   background-repeat: no-repeat; 
   background-size: cover;
+  background-position: bottom;
+
 }
 
 .studios {
@@ -18,7 +20,6 @@
   }
 
   &__suptext {
-    width: 263px;
     height: 20px;
 
 
@@ -38,7 +39,6 @@
   }
 
   &__title {
-    width: 463px;
     height: 60px;
 
 
@@ -56,7 +56,7 @@
   }
 
   &__subtext {
-    width: 580px;
+    width: 800px; 
     height: 80px;
 
 
@@ -73,36 +73,5 @@
 
   }
 
-  &__right {
-    width: 100%;
-    display: flex;
-    justify-content: end;
-    gap: 16px;
-    bottom: 0px;
-    right: 0px;
 
-  }
-
-  &__right__items {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    
-  }
-
-  &__right__items__text {
-    height: 12px;
-
-
-    font-family: 'Poppins';
-    font-style: normal;
-    font-weight: 400;
-    font-size: 12px;
-    line-height: 12px;
-    /* identical to box height, or 100% */
-
-    color: #FFFFFF;
-
-
-  }
 }

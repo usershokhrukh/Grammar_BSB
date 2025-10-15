@@ -1,4 +1,4 @@
-@import "./__general";
+
 
 .navbar-wrapper {
   position: fixed;
@@ -10,7 +10,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 30px 152px;
+  padding: 30px 50px;
 
   &__right {
     display: flex;
@@ -22,6 +22,17 @@
     display: flex;
     align-items: center;
     gap: 56px;
+  }
+
+  &__link-contact {
+    height: 20px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 0;
+    color: black;
+
   }
 
   &__link {

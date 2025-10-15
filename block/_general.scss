@@ -1,3 +1,8 @@
+html{ 
+  scroll-behavior: smooth;
+}
+
+
 *{
   padding: 0;
   margin: 0;
@@ -13,10 +18,9 @@
 }
 
 .contain {
-  position: relative;
-  width: 1440px;
-  flex-shrink: 10;
+  max-width: 3000px;
   margin: auto;
+  width: 100%;
 
 }
 

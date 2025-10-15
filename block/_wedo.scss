@@ -11,10 +11,11 @@
     display: flex;
     flex-direction: column;
     align-items: center;
+    gap: 10px;
   }
 
   &__title {
-    width: 248px;
+    // width: 248px;
     height: 42px;
 
 
@@ -50,34 +51,49 @@
   &__cards {
     display: flex;
     flex-wrap: wrap;
-    gap: 16px;
+    gap: 30px;
     justify-content: center;
   }
 
   &__items {
-    width: 576px;
-    height: 600px;
+    position: relative;
+    width: 476px;
+    height: 800px;
     display: flex;
     flex-direction: column;
     padding: 0px 45px 30px 30px;
     justify-content: end;
     align-items: start;
     background-repeat: no-repeat;
-    background-size: contain; 
+    background-size: contain;
+
+
     
+  }
+
+
+  &__items-div-second {
+    position: absolute;
+    bottom: 100px;
+    left: 0px;
+    display: flex;
+    flex-direction: column;
+    padding: 0px 45px 30px 0px;
+    justify-content: end;
+    align-items: start;
   }
   
   &__items:nth-child(1) {
-    background-image: url(../images/wedo__img1.png);
+    background-image: url(../images/qisqartma.png);
   }
    &__items:nth-child(2) {
-    background-image: url(../images/wedo__img2.png);
+    background-image: url(../images/ustoz.png);
   }
    &__items:nth-child(3) {
-    background-image: url(../images/wedo__img3.png);
+    background-image: url(../images/hechnarsa.png);
   }
    &__items:nth-child(4) {
-    background-image: url(../images/wedo__img4.png);
+    background-image: url(../images/aralash-2.png);
   }
 
   &__items-title {
@@ -109,46 +125,5 @@
 
   }
 
-  &__items-div {
-    padding: 9px 10px 8px 4px;
-    display: flex;
-    background-color: white;
-    border-radius: 10px;
-    gap: 6px;
-    align-items: center;
-  }
-
-  &__items-div-link {
-    height: 20px;
-    font-family: 'Poppins';
-    font-style: normal;
-    font-weight: 400;
-    font-size: 15px;
-    line-height: 20px;
-    transition: all 0.6s ease-in-out;
-    /* identical to box height, or 133% */
-    letter-spacing: 0.4px;
-    
-    color: #000000;
-
-  }
-
-  &__items-div-item-first {
-    width: 32px;
-    height: 32px;
-    border-radius: 10px;
-    background-color: #181818;
-    transition: all 0.6s ease-in-out;
-  }
-
-
-  &__items-div:hover .wedo__items-div-item {
-    transform: translateX(95px);
-  }
-
-  &__items-div:hover .wedo__items-div-link {
-    transform: translateX(-35px);
-    text-shadow: 0px 5px 15px black;
-  }
   
 }
